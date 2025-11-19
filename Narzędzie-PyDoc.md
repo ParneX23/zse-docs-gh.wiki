@@ -21,4 +21,4 @@
 > python3 -m pydoc -w MojModul/MojaKlasa
 > ```
 ## Wynik
-> Tutaj uczeń prezentuje screen z wynikiem działania w/w polecenia wykonanego na swoim komputerze
+> <img width="865" height="298" alt="image" src="https://github.com/user-attachments/assets/9d39929c-3d0a-419b-abf6-d2f76dfa875f" />
