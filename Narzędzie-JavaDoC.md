@@ -13,4 +13,4 @@
 > javadoc *.java
 > ```
 ## Wynik
-> Tutaj uczeń prezentuje screen z wynikiem działania w/w polecenia wykonanego na swoim komputerze
+<img width="600" height="300" alt="wynik" src="https://github.com/user-attachments/assets/5bb1fd45-2b1f-4a4f-bcb3-e106e64fa6ed" />
