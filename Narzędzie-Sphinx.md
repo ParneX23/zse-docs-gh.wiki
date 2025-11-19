@@ -16,4 +16,4 @@
 > sphinx-build -b html katalogKlas mojaDokumentacja
 > ```
 ## Wynik
-> Tutaj uczeń prezentuje screen z wynikiem działania w/w polecenia wykonanego na swoim komputerze
+> <img width="1109" height="377" alt="image" src="https://github.com/user-attachments/assets/2ed5ba15-e4e4-4639-91db-dc8dd5e77df1" />
